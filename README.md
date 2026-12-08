@@ -3,15 +3,15 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F1D1D,50:DC2626,100:F87171&height=230&section=header&text=Kaveesha%20Thejan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20%7C%20Web%20Development%20%7C%20Cybersecurity&descSize=18&descAlignY=58" alt="header" width="100%"/>
 
 <a href="https://github.com/Kavi-exe">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=700&height=50&lines=BSc+(Hons)+Computer+Science+%40+IIT+Sri+Lanka;Full-Stack+Web+Developer;Co-Founder+%40+CeylonForce+Holdings;Aspiring+Cybersecurity+Specialist+%F0%9F%9B%A1%EF%B8%8F;Always+building%2C+always+learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=DC2626&center=true&vCenter=true&width=700&height=50&lines=BSc+(Hons)+Computer+Science+%40+IIT+Sri+Lanka;Full-Stack+Web+Developer;Co-Founder+%40+CeylonForce+Holdings;Aspiring+Cybersecurity+Specialist+%F0%9F%9B%A1%EF%B8%8F;Always+building%2C+always+learning" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <a href="https://github.com/Kavi-exe">
-  <img src="https://komarev.com/ghpvc/?username=Kavi-exe&label=Profile+views&color=10B981&style=for-the-badge" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=Kavi-exe&label=Profile+views&color=DC2626&style=for-the-badge" alt="profile views"/>
 </a>
-<img src="https://img.shields.io/github/followers/Kavi-exe?label=Followers&style=for-the-badge&color=10B981&logo=github" alt="followers"/>
+<img src="https://img.shields.io/github/followers/Kavi-exe?label=Followers&style=for-the-badge&color=DC2626&logo=github" alt="followers"/>
 
 </div>
 
@@ -137,16 +137,16 @@ G/Siridhamma College → Informatics Institute of Technology (IIT), Sri Lanka
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FKavi-exe&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=10B981&logo=github" alt="Public repositories"/>
-<img src="https://img.shields.io/github/followers/Kavi-exe?label=Followers&style=for-the-badge&color=10B981&logo=github" alt="Followers"/>
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FKavi-exe&query=%24.following&label=Following&style=for-the-badge&color=10B981&logo=github" alt="Following"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FKavi-exe&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=DC2626&logo=github" alt="Public repositories"/>
+<img src="https://img.shields.io/github/followers/Kavi-exe?label=Followers&style=for-the-badge&color=DC2626&logo=github" alt="Followers"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FKavi-exe&query=%24.following&label=Following&style=for-the-badge&color=DC2626&logo=github" alt="Following"/>
 
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Kavi-exe&hide_border=true&background=0d1117&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Kavi-exe&hide_border=true&background=ffffff&ring=059669&fire=059669&currStreakLabel=059669&sideLabels=24292f&currStreakNum=24292f&sideNums=24292f&dates=57606a">
-  <img src="https://streak-stats.demolab.com?user=Kavi-exe&hide_border=true&background=0d1117&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="streak"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Kavi-exe&hide_border=true&background=0d1117&ring=DC2626&fire=DC2626&currStreakLabel=DC2626&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Kavi-exe&hide_border=true&background=ffffff&ring=B91C1C&fire=B91C1C&currStreakLabel=B91C1C&sideLabels=24292f&currStreakNum=24292f&sideNums=24292f&dates=57606a">
+  <img src="https://streak-stats.demolab.com?user=Kavi-exe&hide_border=true&background=0d1117&ring=DC2626&fire=DC2626&currStreakLabel=DC2626&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="streak"/>
 </picture>
 
 </div>
