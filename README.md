@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Kaveesha%20Thejan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20%7C%20Web%20Development%20%7C%20Cybersecurity&descSize=18&descAlignY=58" alt="header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:10B981,100:34D399&height=230&section=header&text=Kaveesha%20Thejan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20%7C%20Web%20Development%20%7C%20Cybersecurity&descSize=18&descAlignY=58" alt="header" width="100%"/>
 
 <a href="https://github.com/Kavi-exe">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=700&height=50&lines=BSc+(Hons)+Computer+Science+%40+IIT+Sri+Lanka;Full-Stack+Web+Developer;Co-Founder+%40+CeylonForce+Holdings;Aspiring+Cybersecurity+Specialist+%F0%9F%9B%A1%EF%B8%8F;Always+building%2C+always+learning" alt="Typing SVG" />
@@ -197,6 +197,6 @@ Digital solutions for businesses: websites, automation systems, POS systems and 
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:10B981,100:34D399&height=120&section=footer" alt="footer" width="100%"/>
 
 </div>
