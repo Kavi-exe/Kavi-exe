@@ -159,6 +159,7 @@ G/Siridhamma College → Informatics Institute of Technology (IIT), Sri Lanka
 ### 🎖️ Achievements
 
 <div align="center">
+  <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" alt="Pull Shark" width="80"/>
   <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" alt="YOLO" width="80"/>
   <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" alt="Quickdraw" width="80"/>
 </div>
@@ -167,9 +168,9 @@ G/Siridhamma College → Informatics Institute of Technology (IIT), Sri Lanka
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=Kavi-exe&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=Kavi-exe&theme=flat&no-frame=true&no-bg=true&row=1&column=7&margin-w=10">
-  <img src="https://github-profile-trophy.vercel.app/?username=Kavi-exe&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="trophies"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=Thenuja23&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=Thenuja23&theme=flat&no-frame=true&no-bg=true&row=1&column=7&margin-w=10">
+  <img src="https://github-profile-trophy.vercel.app/?username=Thenuja23&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="trophies"/>
 </picture>
 </div>
 
