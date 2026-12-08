@@ -126,10 +126,10 @@ G/Siridhamma College → Informatics Institute of Technology (IIT), Sri Lanka
 
 | Project | Description | Link |
 | --- | --- | --- |
-| **CeylonForce Website** | Website for my digital solutions company, CeylonForce Holdings | [Repo](https://github.com/Kavi-exe/ceylonforce_web) |
-| **CeylonSuperHub** | Motorcycle and supercar marketplace for Sri Lanka, with email OTP verification, Google OAuth and a dark glassmorphism UI (vanilla JS, Express, SQLite) | In progress |
-| **Haus & Co** | University SDGP project: an all-in-one home construction platform for Sri Lanka covering floor plans, cost estimates, contractor booking and furniture placement | In progress |
 | **SioraTea** | Web project | [Repo](https://github.com/chamithsilva10/SioraTea) |
+| **PepperBee** | Website for the PepperBee food shop with a home page, a menu page and a "Happy Customers" upload-preview page, styled with Tailwind CSS | [Repo](https://github.com/Ceylonforce/PepperBee) |
+| **Devasurendra Gems & Jewellers** | Next.js and TypeScript website for a jewellery business, with an admin portal, a Supabase backend and animated, 3D-enhanced visuals | [Repo](https://github.com/Ceylonforce/Devasurendra-Gems-Jewellers-PLT) |
+| **CeylonSuperHub** | Motorcycle and supercar marketplace for Sri Lanka, with email OTP verification, Google OAuth and a dark glassmorphism UI (vanilla JS, Express, SQLite) | In progress |
 
 ---
 
@@ -137,16 +137,11 @@ G/Siridhamma College → Informatics Institute of Technology (IIT), Sri Lanka
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Kavi-exe&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=10B981&icon_color=10B981&text_color=c9d1d9">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Kavi-exe&show_icons=true&hide_border=true&count_private=true&bg_color=ffffff&title_color=059669&icon_color=059669&text_color=24292f">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Kavi-exe&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=10B981&icon_color=10B981&text_color=c9d1d9" alt="stats"/>
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Kavi-exe&layout=compact&hide_border=true&bg_color=0d1117&title_color=10B981&text_color=c9d1d9">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Kavi-exe&layout=compact&hide_border=true&bg_color=ffffff&title_color=059669&text_color=24292f">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kavi-exe&layout=compact&hide_border=true&bg_color=0d1117&title_color=10B981&text_color=c9d1d9" alt="top languages"/>
-</picture>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FKavi-exe&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=10B981&logo=github" alt="Public repositories"/>
+<img src="https://img.shields.io/github/followers/Kavi-exe?label=Followers&style=for-the-badge&color=10B981&logo=github" alt="Followers"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FKavi-exe&query=%24.following&label=Following&style=for-the-badge&color=10B981&logo=github" alt="Following"/>
+
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Kavi-exe&hide_border=true&background=0d1117&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e">
