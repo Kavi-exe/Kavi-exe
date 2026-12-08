@@ -164,16 +164,6 @@ G/Siridhamma College → Informatics Institute of Technology (IIT), Sri Lanka
   <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" alt="Quickdraw" width="80"/>
 </div>
 
-### 🏆 Trophies
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=Thenuja23&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=Thenuja23&theme=flat&no-frame=true&no-bg=true&row=1&column=7&margin-w=10">
-  <img src="https://github-profile-trophy.vercel.app/?username=Thenuja23&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="trophies"/>
-</picture>
-</div>
-
 ---
 
 ## 📈 Contribution Activity
