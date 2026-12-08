@@ -1,1 +1,159 @@
 ![snake](https://raw.githubusercontent.com/Kavi-exe/Kavi-exe/output/snake-purple.svg)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Kaveesha%20Thejan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20%7C%20Web%20Development%20%7C%20Cybersecurity&descSize=18&descAlignY=58" alt="header" width="100%"/>
+
+<a href="https://github.com/Kavi-exe">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=700&height=50&lines=BSc+(Hons)+Computer+Science+%40+IIT+Sri+Lanka;Full-Stack+Web+Developer;Co-Founder+%40+CeylonForce+Holdings;Aspiring+Cybersecurity+Specialist+%F0%9F%9B%A1%EF%B8%8F;Always+building%2C+always+learning" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<a href="https://github.com/Kavi-exe">
+  <img src="https://komarev.com/ghpvc/?username=Kavi-exe&label=Profile+views&color=10B981&style=for-the-badge" alt="profile views"/>
+</a>
+<img src="https://img.shields.io/github/followers/Kavi-exe?label=Followers&style=for-the-badge&color=10B981&logo=github" alt="followers"/>
+
+</div>
+
+---
+
+## About Me
+
+**Hello, I'm Kaveesha Thejan.** I'm a **Computer Science student at the Informatics Institute of Technology (IIT), Sri Lanka**, pursuing a **BSc (Hons) in Computer Science**, and **Co-Founder of CeylonForce Holdings (Pvt) Ltd**, a digital solutions company building web systems and automation for businesses.
+
+I love turning ideas into working products. I build web applications end to end, from the frontend experience to the backend, and my long-term goal is a **Master's in Cybersecurity**.
+
+#### My Educational Background
+
+G/Siridhamma College → Informatics Institute of Technology (IIT), Sri Lanka
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Frameworks & Runtime**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+
+**Databases**
+
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**Design**
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![draw.io](https://img.shields.io/badge/draw.io-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
+
+## Featured Projects
+
+| Project | Description | Link |
+| --- | --- | --- |
+| **CeylonForce Website** | Website for my digital solutions company, CeylonForce Holdings | [Repo](https://github.com/Kavi-exe/ceylonforce_web) |
+| **CeylonSuperHub** | Motorcycle and supercar marketplace for Sri Lanka, with email OTP verification, Google OAuth and a dark glassmorphism UI (vanilla JS, Express, SQLite) | In progress |
+| **Haus & Co** | University SDGP project: an all-in-one home construction platform for Sri Lanka covering floor plans, cost estimates, contractor booking and furniture placement | In progress |
+| **SioraTea** | Web project | [Repo](https://github.com/chamithsilva10/SioraTea) |
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Kavi-exe&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=10B981&icon_color=10B981&text_color=c9d1d9">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Kavi-exe&show_icons=true&hide_border=true&count_private=true&bg_color=ffffff&title_color=059669&icon_color=059669&text_color=24292f">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Kavi-exe&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=10B981&icon_color=10B981&text_color=c9d1d9" alt="stats"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Kavi-exe&layout=compact&hide_border=true&bg_color=0d1117&title_color=10B981&text_color=c9d1d9">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Kavi-exe&layout=compact&hide_border=true&bg_color=ffffff&title_color=059669&text_color=24292f">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kavi-exe&layout=compact&hide_border=true&bg_color=0d1117&title_color=10B981&text_color=c9d1d9" alt="top languages"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Kavi-exe&hide_border=true&background=0d1117&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Kavi-exe&hide_border=true&background=ffffff&ring=059669&fire=059669&currStreakLabel=059669&sideLabels=24292f&currStreakNum=24292f&sideNums=24292f&dates=57606a">
+  <img src="https://streak-stats.demolab.com?user=Kavi-exe&hide_border=true&background=0d1117&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="streak"/>
+</picture>
+
+</div>
+
+### 🏆 Trophies
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=Kavi-exe&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=Kavi-exe&theme=flat&no-frame=true&no-bg=true&row=1&column=7&margin-w=10">
+  <img src="https://github-profile-trophy.vercel.app/?username=Kavi-exe&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="trophies"/>
+</picture>
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Kavi-exe&bg_color=0d1117&color=10B981&line=10B981&point=ffffff&area=true&area_color=10B981&hide_border=true&v=1">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Kavi-exe&bg_color=ffffff&color=059669&line=059669&point=24292f&area=true&area_color=059669&hide_border=true&v=1">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kavi-exe&bg_color=0d1117&color=10B981&line=10B981&point=ffffff&area=true&area_color=10B981&hide_border=true&v=1" alt="activity graph" width="100%"/>
+</picture>
+</div>
+
+---
+
+## 🎯 Currently Focused On
+
+- [x] Core Computer Science fundamentals
+- [x] Full-stack web application development
+- [ ] Cybersecurity fundamentals
+- [ ] Growing CeylonForce Holdings and launching my own products
+- [ ] Master's in Cybersecurity (long-term goal)
+
+---
+
+### Co-Founder of CeylonForce Holdings (Pvt) Ltd
+
+Digital solutions for businesses: websites, automation systems, POS systems and more.
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Kavi-exe"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/kaveesha-thejan-87802b2a9"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:kaveeshathejan2@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="quote"/>
+</picture>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="footer" width="100%"/>
+
+</div>
