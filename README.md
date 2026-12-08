@@ -151,6 +151,8 @@ G/Siridhamma College → Informatics Institute of Technology (IIT), Sri Lanka
 
 </div>
 
+---
+
 ### 🎖️ Achievements
 
 <div align="center">
