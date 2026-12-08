@@ -1,5 +1,3 @@
-![snake](https://raw.githubusercontent.com/Kavi-exe/Kavi-exe/output/snake-purple.svg)
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Kaveesha%20Thejan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20%7C%20Web%20Development%20%7C%20Cybersecurity&descSize=18&descAlignY=58" alt="header" width="100%"/>
@@ -16,6 +14,8 @@
 <img src="https://img.shields.io/github/followers/Kavi-exe?label=Followers&style=for-the-badge&color=10B981&logo=github" alt="followers"/>
 
 </div>
+
+![snake](https://raw.githubusercontent.com/Kavi-exe/Kavi-exe/output/snake-purple.svg)
 
 ---
 
