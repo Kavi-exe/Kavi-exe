@@ -15,7 +15,7 @@
 
 </div>
 
-![snake](https://raw.githubusercontent.com/Kavi-exe/Kavi-exe/output/snake-purple.svg)
+![snake](https://raw.githubusercontent.com/Kavi-exe/Kavi-exe/output/snake-red.svg)
 
 ---
 
