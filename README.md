@@ -156,6 +156,13 @@ G/Siridhamma College → Informatics Institute of Technology (IIT), Sri Lanka
 
 </div>
 
+### 🎖️ Achievements
+
+<div align="center">
+  <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" alt="YOLO" width="80"/>
+  <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" alt="Quickdraw" width="80"/>
+</div>
+
 ### 🏆 Trophies
 
 <div align="center">
