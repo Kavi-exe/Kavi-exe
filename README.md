@@ -190,9 +190,9 @@ Digital solutions for businesses: websites, automation systems, POS systems and 
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="quote"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&symbolColor=DC2626">
+  <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light&symbolColor=B91C1C">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&symbolColor=DC2626" alt="quote"/>
 </picture>
 
 <br/>
